@@ -1,0 +1,9 @@
+.vscode/
+_pycache_/
+*.pyc
+output/
+*.mp4
+*.avi
+.venv/
+venv/
+.env
